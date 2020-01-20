@@ -1,4 +1,4 @@
-# My ConformBuddie
+# My ConformityBuddy
 
 My ConformBuddie is an application that manage compliance referants in company who deals with reglementation rules and wants to fight corruption efficiantly.
 
