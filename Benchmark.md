@@ -6,4 +6,4 @@ Cela signifie peu ou pas du tout de contrôle de la validité du format des donn
 Pas d'audit (qui met à jour? et quand?) pas de notion de responsabilité clairement établie (authoring) et traçabilité partielle des chargements des données.
 
 Cette source d'information stratégique que constitue ce référentiel n'est pas partagée vers d'autres environnements qui pourraient pourtant en avoir le besoin.  
-Ceux ci risquent d'utiliser d'autres référentiels qui ne seraient pas mis à jour ni gérés de la même manière et constituerait de fait des incohérences et entrainerait une détérioration de la qualité de cette données.
+Ceux ci risquent d'utiliser d'autres référentiels qui ne seraient pas mis à jour ni gérés de la même manière et constituerait de fait des incohérences et entrainerait une détérioration de la qualité de cette donnée.
