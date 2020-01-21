@@ -4,3 +4,6 @@ Le référentiel des LCO "Local Compliance Officer" utilisé actuellement est co
 Cela signifie peu ou pas du tout de contrôle de la validité du format des données.
 
 Pas d'audit (qui met à jour et quand) pas de notion de responsabilité clairement établie () et traçabilité partielle des chargements des données.
+
+Cette source d'information stratégique que constitue ce référentiel n'est pas partagée vers d'autres environnements qui pourrait pourtant en avoir besoin.
+Ceux ci risquent d'utiliser d'autres référentiels qui ne seraient pas mis à jour ni gérés de la même manière avec toutes les incohérences que cela pourraient entraîner à l'échelle du groupe.
