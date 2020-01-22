@@ -1,0 +1,1 @@
+![Edmont](https://github.com/fredsced/MasterPiece/blob/master/project-resources/personae/persona1.png)
