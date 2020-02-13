@@ -1,6 +1,6 @@
 # My ConformityBuddy
 
-My ConformBuddy is an application that manages compliance referants in company who deals with reglementation rules and wants to fight corruption efficiantly.
+My ConformBuddy is an project that manages compliance referants in company who deals with reglementation rules and wants to fight corruption efficiantly.
 
 This app could be a reference at the company scale and be used as a golden source for other internals applications to determinate the compliance referant of any collaborator according the scope choosen.
 
