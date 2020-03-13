@@ -16,9 +16,36 @@ Sonia m'a parlé que l'app LCO, pourrait permettre de "sortir" des LCO (référe
 exemple :
 
 * un LCO risk :  en fonction de la compétence d'une personne dans un domaine.
-* un LCO Gems : en fonction de sa proximité géographique ou de hiérarchique avec un déclarant 
+* un LCO Gems : en fonction de sa proximité géographique (service) (anticorruption) ou de hiérarchique avec un déclarant 
 * un LCO kyc : en fonction d'autres critères
 
 Ce qui voudrait dire que l'appli devrait puiser des datas depuis plusieurs ressources ( people, sakkhara et autres ) mais est ce bien envisageable dans le cadre d'un chef d'oeuvre qui doit être présenté en dehors de la SG....) 
 
+
 Doit on mocker chacune de ses ressources ? 
+mocker les appels a Sakarah et People 
+
+une liste de 100  référents conformité
+
+myc
+compass
+
+
+prevoir des parametres secondaires
+projet 
+risque
+
+Sur 100 référents LCO
+il pourrait y avoir 
+* 20 référents pour GEMS (en fonction de critères BU/SU et location)
+* 3 référents pour risk (en fonction du domaine de compétence)
+
+
+un webchat ? pour mettre en relation un LCO avec un utilisateur  
+
+      
+
+risque 
+projet 
+indefini
+ 
