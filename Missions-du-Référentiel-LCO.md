@@ -11,7 +11,7 @@ Modes d'exposition de la donnée :
 * via un fichier csv
 
 
-Sonia m'a parlé que l'app LCO, pourrait permettre de "sortir" des LCO (référents conformité) en fonction du périmètre de chaque besoin métier
+Sonia m'a parlé que l'app LCO, pourrait permettre de "sortir" des LCO (référents conformité) en fonction de chaque besoin métier
 
 exemple :
 
