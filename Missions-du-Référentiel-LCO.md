@@ -16,7 +16,7 @@ Sonia m'a parlé que l'app LCO, pourrait permettre de "sortir" des LCO (référe
 exemple :
 
 * un LCO risk :  en fonction de la compétence d'une personne dans un domaine.
-* un LCO Gems : en fonction de sa proximité géographique ou de service avec un déclarant 
+* un LCO Gems : en fonction de sa proximité géographique ou de hiérarchique avec un déclarant 
 * un LCO kyc : en fonction d'autres critères
 
 Ce qui voudrait dire que l'appli devrait puiser des datas depuis plusieurs ressources ( people, sakkhara et autres ) mais est ce bien envisageable dans le cadre d'un chef d'oeuvre qui doit être présenté en dehors de la SG....) 
