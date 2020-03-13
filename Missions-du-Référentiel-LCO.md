@@ -11,7 +11,7 @@ Modes d'exposition de la donnée :
 * via un fichier csv
 
 
-Sonia m'a parlé que l'app LCO, pourrait permettre de "sortir" des LCO en fonction du périmètre de chaque besoin métier
+Sonia m'a parlé que l'app LCO, pourrait permettre de "sortir" des LCO (référents conformité) en fonction du périmètre de chaque besoin métier
 
 exemple :
 
@@ -19,6 +19,6 @@ exemple :
 * un LCO Gems : en fonction de sa proximité géographique ou de service avec un déclarant 
 * un LCO kyc : en fonction d'autres critères
 
-Ce qui voudrait dire que l'appli devrait puiser des datas depuis plusieurs ressources ( people, sakkhara et autres ) mais est bien envisageable dans le cadre d'un chef d'oeuvre qui doit être présenté en dehors de la SG....) 
+Ce qui voudrait dire que l'appli devrait puiser des datas depuis plusieurs ressources ( people, sakkhara et autres ) mais est ce bien envisageable dans le cadre d'un chef d'oeuvre qui doit être présenté en dehors de la SG....) 
 
 Doit on mocker chacune de ses ressources ? 
