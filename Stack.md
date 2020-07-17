@@ -4,7 +4,7 @@ Utilisation de la richesse des librairies proposées par le framework pour réso
 Documentation riche et communauté très active.   
 OpenSource
 
-## Back-end *Java Spring*
+## Back-end *Java SpringBoot*
 Choix d'un langage robuste et qui a fait ses preuves depuis le milieu des années 1990.  
 Richesse de sa librairie afin d'implémenter des fonctionnalités récurrentes à moindre coût.  
 Framework qui permet de gagner en productivité, particulièrement adapté pour la construction de web service.  
