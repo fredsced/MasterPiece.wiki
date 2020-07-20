@@ -1,3 +1,3 @@
 ToC
 
-*[Home](https://github.com/fredsced/MasterPiece/wiki/Home-(en))
+* [Home](https://github.com/fredsced/MasterPiece/wiki/Home-(en))
