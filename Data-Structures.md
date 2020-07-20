@@ -1,4 +1,4 @@
-![Entities](https://raw.githubusercontent.com/fredsced/MasterPiece/master/project-resources/ER_Diagramm/entities_1.1.png)
+![Entities](https://raw.githubusercontent.com/fredsced/MasterPiece/master/project-resources/ER_Diagramm/entities_1.2.png)
 
 
 MPD 1.0
