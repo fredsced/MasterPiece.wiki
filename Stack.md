@@ -1,6 +1,6 @@
 ## Front-end *REACT*
 Choix d'un **framework/librairie** en plus de Java-Script natif pour gagner en productivité.  
-Utilisation de la richesse des librairies proposées dans l'écho-système REACT pour résoudre des problématiques récurrentes à la conception d'un site web (UI [*MaterialUI*], gestion et validation d'un formulaire [*formik, yup*], internationalisation [*react-intl*], babel et polyfill pour permettre la compatibilité sur différents navigateurs).  
+Utilisation de la richesse des librairies proposées dans l'écho-système REACT pour résoudre des problématiques récurrentes à la conception d'un site web (UI [*MaterialUI*], gestion et validation d'un formulaire [*formik, yup*], internationalisation [*react-intl*], [*babel*] et [*polyfill*] pour permettre la compatibilité sur différents navigateurs).  
 Documentation riche et communauté très active.   
 OpenSource et toujours en évolution
 
