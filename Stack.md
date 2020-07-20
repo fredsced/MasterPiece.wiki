@@ -10,7 +10,7 @@ Richesse de sa librairie afin d'implémenter des fonctionnalités récurrentes �
 Framework qui permet de gagner en productivité, particulièrement adapté pour la construction de web service.  
 Gestion de la sécurité et contrôle de données en entrée et sortie facilité par le framework.  
 Documentation riche, beaucoup de références.  
-OpenSource et toujours en évolution (openJDK / adoptJDK)
+OpenSource et toujours en évolution (adoptOpenJDK)
 
 ## Base de données *MySQL*
 Choix d'une base de données relationnelle car les entités mise en place dans l'application nécessite des relations entre elles.
