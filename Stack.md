@@ -5,7 +5,7 @@ Documentation riche et communauté très active.
 OpenSource et toujours en évolution
 
 ## Back-end *JAVA SPRINGBOOT*
-Choix d'un langage robuste et qui a fait ses preuves depuis le milieu des années 1990.  
+Choix d'un langage robuste orienté objet et qui a fait ses preuves depuis le milieu des années 1990.  
 Richesse de sa librairie afin d'implémenter des fonctionnalités récurrentes à moindre coût.  
 Framework qui permet de gagner en productivité, particulièrement adapté pour la construction de web service.  
 Gestion de la sécurité et contrôle de données en entrée et sortie facilité par le framework.  
