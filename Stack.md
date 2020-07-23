@@ -13,7 +13,7 @@ Documentation riche, beaucoup de références.
 OpenSource et toujours en évolution (adoptOpenJDK)
 
 ## Base de données *MySQL*
-Choix d'une base de données relationnelle car les entités mise en place dans l'application nécessite des relations entre elles.
+Choix d'une base de données relationnelle car les entités mises en place dans l'application nécessitent des relations entre elles.
 Possibilité de créer rapidement un modèle physique de données (une fois la conception réalisée) avec l'outil gratuit workbench.
 
 
