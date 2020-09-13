@@ -11,6 +11,7 @@ Malheureusement il n’existe pas toujours un référentiel qui répertorie cett
 Le référentiel des LCO "Local Compliance Officer" utilisé actuellement est constitué d'un fichier excel, ce fichier est directement chargé en base de données.
 
 Bien souvent chaque entité de la conformité utilise son propre référentiel, cela soulève plusieurs problématiques  :
+
 Cette source d'information stratégique que constitue ce référentiel n'est pas partagée vers d'autres environnements qui pourraient pourtant en avoir le besoin.  
 	
 - L’information n’est pas centralisée, elle est dispersée, une information décentralisée et dispersée est une information difficilement d’accessible et compliqué à trouver 
