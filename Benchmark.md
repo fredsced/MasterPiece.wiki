@@ -25,9 +25,9 @@ Bien souvent chaque entité de la conformité utilise son propre référentiel, 
 Elle peut prendre  en fonction du service la forme d’un fichier excel, dans la base de données d’un progiciel, ou simplement sous la forme d’un document pdf.
 
 - La question peut aussi se poser sur la qualité de la donnée : 
-	- Est ce que l’interface utilisateur qui a permis l’insertion de cette données à verifier et contrôler les champs rentrés par l’utilisateur ?
-        - Est ce que l’on sait quand cette donnée a été mise à jour ? 
+   - Est ce que l’interface utilisateur qui a permis l’insertion de cette données à verifier et contrôler les champs rentrés par l’utilisateur ?
+- Est ce que l’on sait quand cette donnée a été mise à jour ? 
 
-        - Est que l’on connaît l’auteur des modifications de la donnée ? 
+- Est que l’on connaît l’auteur des modifications de la donnée ? 
 
 L’objectif du projet myCompliancePal est donc de proposer ce référentiel de référents conformités.
